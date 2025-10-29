@@ -29,9 +29,13 @@
 ### 1. **BACKEND SETUP**
 
 cd AI-POWERED-RESUME-SCREENER-MAIN
+
 python -m venv venv
+
 venv\Scripts\activate # ON WINDOWS
+
 pip install -r requirements.txt
+
 python -m spacy download en_core_web_sm
 
 text
@@ -39,7 +43,9 @@ text
 - MAKE SURE POSTGRESQL IS RUNNING, AND CREATE THE DATABASE AND TABLE:
 
 CREATE DATABASE resume_db;
+
 \c resume_db
+
 CREATE TABLE resumes (
 id SERIAL PRIMARY KEY,
 filename TEXT,
@@ -58,7 +64,9 @@ text
 ### 2. **FRONTEND SETUP**
 
 cd resume-screener-frontend
+
 npm install
+
 npm start
 
 text
@@ -67,13 +75,8 @@ text
 
 ## ⚡ PROJECT STRUCTURE
 
-AI-POWERED-RESUME-SCREENER-MAIN/
-│
-├── app.py # FLASK BACKEND
-├── uploads/ # UPLOADED RESUMES
-├── resume-screener-frontend # REACT FRONTEND
-├── requirements.txt # PYTHON DEPENDENCIES
-└── README.md
+<img width="226" height="113" alt="image" src="https://github.com/user-attachments/assets/e3fed9e6-a3c8-4764-b274-be02426a75ae" />
+
 
 text
 
