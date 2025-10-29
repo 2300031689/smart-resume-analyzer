@@ -38,7 +38,7 @@ pip install -r requirements.txt
 
 python -m spacy download en_core_web_sm
 
-text
+
 
 - MAKE SURE POSTGRESQL IS RUNNING, AND CREATE THE DATABASE AND TABLE:
 
@@ -54,12 +54,12 @@ experience INTEGER,
 education TEXT
 );
 
-text
+
 
 - START THE BACKEND:
 flask run
 
-text
+
 
 ### 2. **FRONTEND SETUP**
 
@@ -69,7 +69,7 @@ npm install
 
 npm start
 
-text
+
 
 ---
 
@@ -78,7 +78,7 @@ text
 <img width="226" height="113" alt="image" src="https://github.com/user-attachments/assets/e3fed9e6-a3c8-4764-b274-be02426a75ae" />
 
 
-text
+
 
 ---
 
